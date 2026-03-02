@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="120" fill="#7733ff"/>
+  <!-- Eye/Vision shape -->
+  <path d="M80 256C80 256 166 132 256 132C346 132 432 256 432 256C432 256 346 380 256 380C166 380 80 256 80 256Z"
+    stroke="white" stroke-width="28" stroke-linejoin="round" fill="none"/>
+  <!-- Pupil -->
+  <circle cx="256" cy="256" r="62" fill="white"/>
+  <circle cx="256" cy="256" r="38" fill="#7733ff"/>
+  <!-- Highlight -->
+  <circle cx="272" cy="240" r="14" fill="white" opacity="0.8"/>
+  <!-- AI sparkle -->
+  <path d="M390 100L398 124L422 132L398 140L390 164L382 140L358 132L382 124L390 100Z" fill="white" opacity="0.9"/>
+</svg>
